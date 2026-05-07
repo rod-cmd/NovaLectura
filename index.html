@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaLectura | Librería Online</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<!-- =========================
+🔹 HEADER / NAVBAR
+========================= -->
+<header class="header">
+    <nav class="navbar container">
+
+        <h1 class="logo">📚 NovaLectura</h1>
+
+        <ul class="nav-menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="libros.html">Libros</a></li>
+            <li><a href="nosotros.html">Acerca de</a></li>
+        </ul>
+
+        <ul class="nav-menu">
+
+            <a href="favoritos.html" class="icono">❤️Favoritos</a>
+            <a href="carrito.html" class="icono">🛒Carrito</a>
+
+        </ul>
+
+        <div class="nav-actions">
+
+
+            <a href="ingresar.html" class="btn-login">Ingresar</a>
+            <a href="registro.html" class="btn-register">Registrarse</a>
+
+        </div>
+
+    </nav>
+</header>
+
+
+<!-- =========================
+🔹 HERO
+========================= -->
+<section class="hero">
+    <div class="hero-content container">
+
+        <h2>Encuentra tu próxima lectura</h2>
+        <p>Libros físicos, ebooks y ofertas exclusivas</p>
+
+        <div class="hero-buttons">
+            <a href="libros.html" class="btn">Explorar Libros</a>
+            <a href="#ofertas" class="btn-outline">Ver ofertas</a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =========================
+🔹 CATEGORÍAS (ADAPTADO A libros.html)
+========================= -->
+<section class="categorias container">
+
+    <h2>Categorías</h2>
+
+    <div class="grid-categorias">
+
+        <!-- 📖 LITERATURA -->
+        <div class="categoria">
+            <h3>📖 Literatura</h3>
+            <ul>
+                <li><a href="libros.html?cat=novela">Novela</a></li>
+                
+            </ul>
+        </div>
+
+        <!-- 📘 NO FICCIÓN -->
+        <div class="categoria">
+            <h3>📘 No Ficción</h3>
+            <ul>
+                <li><a href="libros.html?cat=historia">Historia</a></li>
+                <li><a href="libros.html?cat=biografia">Biografías</a></li>
+                <li><a href="libros.html?cat=negocios">Negocios</a></li>
+            </ul>
+        </div>
+
+        <!-- 💻 TECNOLOGÍA -->
+        <div class="categoria">
+            <h3>💻 Tecnología</h3>
+            <ul>
+                <li><a href="libros.html?cat=programacion">Programación</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+🔹 DESTACADOS
+========================= -->
+<section class="destacados container">
+
+    <h2>Libros Destacados</h2>
+
+    <div class="grid-libros">
+
+        <!-- LIBRO 1 -->
+        <div class="card">
+
+            <div class="img-container">
+                <img src="img/habitosatomicos.png" alt="Hábitos Atómicos">
+            </div>
+
+            <span class="badge">Físico</span>
+
+            <h3>Hábitos Atómicos</h3>
+            <p>James Clear</p>
+
+            <div class="precio">
+                <span class="nuevo">Bs. 120</span>
+                <span class="old">Bs. 150</span>
+            </div>
+
+            <div class="acciones">
+                <button onclick="agregarCarrito(
+                    'Hábitos Atómicos',
+                    120,
+                    'img/habitosatomicos.png'
+                )">🛒</button>
+
+                <button onclick="agregarFavorito(
+                    'Hábitos Atómicos',
+                    120,
+                    'img/habitosatomicos.png'
+                )">❤️</button>
+            </div>
+
+        </div>
+
+        <!-- LIBRO 2 -->
+        <div class="card">
+
+            <div class="img-container">
+                <img src="img/cleancode.png" alt="Clean Code">
+            </div>
+
+            <span class="badge ebook">Ebook</span>
+
+            <h3>Clean Code</h3>
+            <p>Robert C. Martin</p>
+
+            <div class="precio">
+                <span class="nuevo">Bs. 80</span>
+                <span class="old">Bs. 100</span>
+            </div>
+
+            <div class="acciones">
+                <button onclick="agregarCarrito('Clean Code', 80, 'img/cleancode.png')">🛒</button>
+
+                <button onclick="agregarFavorito('Clean Code', 80, 'img/cleancode.png')">❤️</button>
+            </div>
+
+        </div>
+
+        <!-- LIBRO 3 -->
+        <div class="card">
+
+            <div class="img-container">
+                <img src="img/menteprodigiosa.png" alt="Una mente prodigiosa">
+            </div>
+
+            <span class="badge ebook">Ebook</span>
+
+            <h3>Una mente prodigiosa</h3>
+            <p>Sylvia Nasar</p>
+
+            <div class="precio">
+                <span class="nuevo">Bs. 100</span>
+                <span class="old">Bs. 130</span>
+            </div>
+
+            <div class="acciones">
+                <button onclick="agregarCarrito('Una mente prodigiosa', 100, 'img/menteprodigiosa.png')">🛒</button>
+
+                <button onclick="agregarFavorito('Una mente prodigiosa', 100, 'img/menteprodigiosa.png')">❤️</button>
+            </div>
+
+        </div>
+
+         <!-- LIBRO 4 -->
+        <div class="card">
+
+            <div class="img-container">
+                <img src="img/cienañosdesoledad.png" alt="Cien años de soledad">
+            </div>
+
+            <span class="badge">Físico</span>
+
+            <h3>Cien años de soledad</h3>
+            <p>Gabriel G. Marquez</p>
+
+            <div class="precio">
+                <span class="nuevo">Bs. 90</span>
+                <span class="old">Bs. 110</span>
+            </div>
+
+            <div class="acciones">
+                <button onclick="agregarCarrito(
+                    'Cien años de soledad',
+                    120,
+                    'img/cienañosdesoledad.png'
+                )">🛒</button>
+
+                <button onclick="agregarFavorito(
+                    'Cien años de soledad',
+                    120,
+                    'img/cienañosdesoledad.png'
+                )">❤️</button>
+            </div>
+
+        </div>
+
+        <!-- LIBRO 5 -->
+        <div class="card">
+
+            <div class="img-container">
+                <img src="img/elpoderdeladisciplina.png" alt="El poder de la disciplina">
+            </div>
+
+            <span class="badge">Físico</span>
+
+            <h3>El poder de la disciplina</h3>
+            <p>Daniel J. Martin</p>
+
+            <div class="precio">
+                <span class="nuevo">Bs. 70</span>
+                <span class="old">Bs. 90</span>
+            </div>
+
+            <div class="acciones">
+                <button onclick="agregarCarrito(
+                    'El poder de la disciplina',
+                    120,
+                    'img/elpoderdeladisciplina.png'
+                )">🛒</button>
+
+                <button onclick="agregarFavorito(
+                    'El poder de la disciplina',
+                    120,
+                    'img/elpoderdeladisciplina.png'
+                )">❤️</button>
+            </div>
+
+        </div>
+
+        <!-- LIBRO 6 -->
+        <div class="card">
+
+            <div class="img-container">
+                <img src="img/katherineporto.png" alt="Micro dosis de amor propio">
+            </div>
+
+            <span class="badge ebook">Ebook</span>
+
+            <h3>Micro dosis de amor propio</h3>
+            <p>katherine Porto</p>
+
+            <div class="precio">
+                <span class="nuevo">Bs. 50</span>
+                <span class="old">Bs. 65</span>
+            </div>
+
+            <div class="acciones">
+                <button onclick="agregarCarrito(
+                    'Micro dosis de amor propio',
+                    120,
+                    'img/katherineporto.png'
+                )">🛒</button>
+
+                <button onclick="agregarFavorito(
+                    'Micro dosis de amor propio',
+                    120,
+                    'img/katherineporto.png'
+                )">❤️</button>
+            </div>
+
+        </div>
+
+        <!-- LIBRO 7 -->
+        <div class="card">
+
+            <div class="img-container">
+                <img src="img/unmundofeliz.png" alt="Un mundo feliz">
+            </div>
+
+            <span class="badge">Físico</span>
+
+            <h3>Un mundo feliz</h3>
+            <p>Aldous Huxley</p>
+
+            <div class="precio">
+                <span class="nuevo">Bs. 85</span>
+                <span class="old">Bs. 95</span>
+            </div>
+
+            <div class="acciones">
+                <button onclick="agregarCarrito(
+                    'Un mundo feliz',
+                    120,
+                    'img/unmundofeliz.png'
+                )">🛒</button>
+
+                <button onclick="agregarFavorito(
+                    'Un mundo feliz',
+                    120,
+                    'img/unmundofeliz.png'
+                )">❤️</button>
+            </div>
+
+        </div>
+
+        <!-- LIBRO 8 -->
+        <div class="card">
+
+            <div class="img-container">
+                <img src="img/elprincito.png" alt="El principito">
+            </div>
+
+            <span class="badge">Físico</span>
+
+            <h3>El principito</h3>
+            <p>Antoine de Saint</p>
+
+            <div class="precio">
+                <span class="nuevo">Bs. 99</span>
+                <span class="old">Bs. 110</span>
+            </div>
+
+            <div class="acciones">
+                <button onclick="agregarCarrito(
+                    'El poder de la disciplina',
+                    120,
+                    'img/elprincito.png'
+                )">🛒</button>
+
+                <button onclick="agregarFavorito(
+                    'El poder de la disciplina',
+                    120,
+                    'img/elprincito.png'
+                )">❤️</button>
+            </div>
+
+        </div>
+
+        <!-- LIBRO 9 -->
+        <div class="card">
+
+            <div class="img-container">
+                <img src="img/lamontaña.png" alt="La montaña eres tú">
+            </div>
+
+            <span class="badge ebook">Ebook</span>
+
+            <h3>La montaña eres tú</h3>
+            <p>Brianna Wiest</p>
+
+            <div class="precio">
+                <span class="nuevo">Bs. 70</span>
+                <span class="old">Bs. 75</span>
+            </div>
+
+            <div class="acciones">
+                <button onclick="agregarCarrito(
+                    'La montaña eres tú',
+                    120,
+                    'img/lamontaña.png'
+                )">🛒</button>
+
+                <button onclick="agregarFavorito(
+                    'La montaña eres tú',
+                    120,
+                    'img/lamontaña.png'
+                )">❤️</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+🔹 COMBOS
+========================= -->
+<section id="ofertas" class="combos container">
+
+    <h2>Mega Ofertas</h2>
+    <h3>Cuesta Menos y Llevas Más</h3>
+
+    <div class="grid-combos">
+
+        <!-- COMBO 1 -->
+        <div class="combo">
+
+            <div class="img-container">
+                <img src="img/combofinanzas.png" alt="Pack Finanzas">
+            </div>
+
+            <h3>Combo Finanzas</h3>
+            <p>Incluye 3 libros clave</p>
+
+            <div class="precio">
+                <span class="nuevo">Bs. 250</span>
+            </div>
+
+            <button onclick="comprarDirecto('Combo Finanzas', 250, 'img/combofinanzas.png')">
+    Comprar
+</button>
+
+        </div>
+
+        <!-- COMBO 2 -->
+        <div class="combo">
+
+            <div class="img-container">
+                <img src="img/packprogramacion.png" alt="Pack Programación">
+            </div>
+
+            <h3>Pack Programación</h3>
+            <p>Aprende desarrollo web</p>
+
+            <div class="precio">
+                <span class="nuevo">Bs. 280</span>
+            </div>
+
+            <button onclick="comprarDirecto('Pack Programación', 280, 'img/packprogramacion.png')">
+    Comprar
+</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+🔹 FAVORITOS INFO
+========================= -->
+<section class="wishlist container">
+    <h2>Favoritos</h2>
+    <p>Guarda libros para comprarlos después ❤️</p>
+</section>
+
+
+<!-- =========================
+🔹 FOOTER
+========================= -->
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <div>
+            <h3>NovaLectura</h3>
+            <p>Librería online moderna</p>
+        </div>
+
+    </div>
+
+</footer>
+
+
+<script src="index.js"></script>
+
+</body>
+</html>

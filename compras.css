@@ -1,0 +1,167 @@
+/* 🔹 RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* 🔹 BODY */
+body {
+    background: #c0cbf4;
+    color: #fff;
+}
+
+/* 🔹 HEADER */
+.header {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #222;
+}
+
+.header h1 {
+    color: gold;
+}
+
+/* 🔹 CONTENEDOR */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* 🔹 RESUMEN */
+.resumen {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.resumen h2 {
+    margin-bottom: 15px;
+    color: gold;
+}
+
+/* 🔹 LISTA DE PRODUCTOS */
+#lista-compra {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* 🔹 ITEM */
+.item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #222;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* 🔹 IMAGEN */
+.item img {
+    width: 70px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* 🔹 INFO */
+.item-info {
+    flex: 1;
+}
+
+.item-info h4 {
+    margin-bottom: 5px;
+}
+
+.item-info p {
+    color: #aaa;
+}
+
+/* 🔹 TOTAL */
+.resumen h3 {
+    margin-top: 20px;
+    text-align: right;
+}
+
+/* 🔹 FORMULARIO */
+.formulario {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.formulario h2 {
+    margin-bottom: 15px;
+    color: gold;
+}
+
+/* 🔹 INPUTS */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input,
+form select {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #222;
+    color: #fff;
+}
+
+/* 🔹 BOTÓN */
+form button {
+    background: linear-gradient(45deg, gold, orange);
+    border: none;
+    padding: 12px;
+    color: #000;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* 🔹 MENSAJE DE ÉXITO */
+#mensaje-exito {
+    margin-top: 20px;
+    padding: 20px;
+    background: #0a3d0a;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#mensaje-exito h2 {
+    color: #00ff88;
+}
+
+/* 🔹 OCULTO */
+.hidden {
+    display: none;
+}
+
+.btn-volver {
+    background: #222;
+    color: gold;
+    border: 1px solid gold;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.btn-volver:hover {
+    background: gold;
+    color: #000;
+}

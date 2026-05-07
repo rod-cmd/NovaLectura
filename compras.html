@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Finalizar Compra | NovaLectura</title>
+    <link rel="stylesheet" href="compras.css">
+</head>
+
+<body>
+
+<header class="header">
+    <h1>💳 Finalizar Compra</h1>
+</header>
+
+<main class="container">
+
+    <button onclick="volver()" class="btn-volver">⬅ Volver</button>
+    <!-- 🔹 RESUMEN DE COMPRA -->
+    <section class="resumen">
+        <h2>🛒 Resumen</h2>
+
+        <div id="lista-compra">
+            <!-- JS insertará productos aquí -->
+        </div>
+
+        <h3>Total: Bs. <span id="total">0</span></h3>
+    </section>
+
+    <!-- 🔹 FORMULARIO -->
+<section class="formulario">
+    <h2>📋 Datos de Compra</h2>
+
+    <form id="form-compra">
+
+        <!-- 🔸 DATOS PERSONALES -->
+        <h3>👤 Información del Cliente</h3>
+
+        <input type="text" id="nombre" placeholder="Nombre completo" required>
+        <input type="email" id="correo" placeholder="Correo electrónico" required>
+        <input type="tel" id="telefono" placeholder="Teléfono / WhatsApp" required>
+
+        <!-- 🔸 ENVÍO -->
+        <h3>📦 Dirección de Envío</h3>
+
+        <input type="text" id="direccion" placeholder="Dirección (calle, zona, ciudad)" required>
+        <input type="text" id="referencia" placeholder="Referencia (ej: casa azul, cerca de...)" required>
+
+        <!-- 🔸 PAGO -->
+        <h3>💳 Método de Pago</h3>
+
+        <select id="metodo" required>
+            <option value="">Selecciona método de pago</option>
+            <option value="efectivo">Pago contra entrega</option>
+            <option value="transferencia">Transferencia bancaria</option>
+            <option value="tarjeta">Tarjeta (simulado)</option>
+        </select>
+
+        <!-- 🔸 INFO DINÁMICA -->
+        <div id="info-pago"></div>
+
+        <!-- 🔸 BOTÓN -->
+        <button type="submit">🛍️ Confirmar Compra</button>
+
+    </form>
+</section>
+
+    <!-- 🔹 MENSAJE DE ÉXITO -->
+    <div id="mensaje-exito" class="hidden">
+        <h2>🎉 ¡Compra realizada con éxito!</h2>
+        <p>Gracias por tu compra 📚</p>
+    </div>
+
+</main>
+
+<script src="compras.js"></script>
+
+</body>
+</html>

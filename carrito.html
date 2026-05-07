@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Carrito | NovaLectura</title>
+    <link rel="stylesheet" href="carrito.css">
+</head>
+
+<body>
+
+<header class="header">
+    <h1>🛒 Tu Carrito</h1>
+
+    <nav class="nav">
+        <a href="index.html">🏠 Inicio</a>
+        <a href="libros.html">📚 Explorar Libros</a>
+        <a href="favoritos.html">❤️ Favoritos</a>
+        <a href="ingresar.html" class="btn-login">🔑 Ingresar</a>
+        <a href="registro.html" class="btn-register">📍 Registrarse</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <!-- 🔹 LISTA DE PRODUCTOS -->
+    <div id="carrito-container">
+
+        <!-- 🔸 EJEMPLO DE CÓMO SE VERÁ (esto luego lo genera JS) -->
+        <!--
+        <div class="producto">
+            <img src="img/libro.jpg" alt="Libro">
+            
+            <div class="info">
+                <h3>Nombre del libro</h3>
+                <p>Precio: Bs. 50</p>
+
+                <div class="acciones">
+                    <button class="btn-eliminar">❌ Eliminar</button>
+                    <button class="btn-comprar">🛒 Comprar</button>
+                </div>
+            </div>
+        </div>
+        -->
+
+    </div>
+
+    <!-- 🔹 TOTAL Y ACCIÓN GLOBAL -->
+    <div class="total">
+        <h2>Total: Bs. <span id="total">0</span></h2>
+
+        <button id="comprarTodo">🛍️ Comprar Todo</button>
+    </div>
+
+</main>
+
+<script src="carrito.js"></script>
+
+</body>
+</html>

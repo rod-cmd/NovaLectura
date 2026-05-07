@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Libros | NovaLectura</title>
+    <link rel="stylesheet" href="libros.css">
+</head>
+
+<body>
+
+<header class="header">
+
+    <h1>📚 NovaLectura</h1>
+
+    <nav class="nav">
+        <a href="index.html">🏠Inicio</a>
+        <a href="favoritos.html">❤️Favoritos</a>
+        <a href="carrito.html">🛒Carrito</a>
+        <a href="ingresar.html" class="btn-login">🔑Ingresar</a>
+        <a href="registro.html" class="btn-register">📍Registrarse</a>
+    </nav>
+
+</header>
+<main class="container">
+
+    <!-- 🔹 FILTROS -->
+    <div class="filtros">
+
+        <!-- BUSCADOR -->
+        <input type="text" id="buscador" placeholder="Buscar libro...">
+
+        <!-- CATEGORÍAS (SOLO LAS TUYAS) -->
+       <select id="categoria">
+    <option value="">Todas</option>
+
+    <option value="novela">Novela</option>
+    <option value="programacion">Programación</option>
+    <option value="historia">Historia</option>
+    <option value="biografia">Biografías</option>
+    <option value="negocios">Negocios</option>
+</select>
+
+        <!-- PRECIO -->
+        <select id="precio">
+            <option value="">Todos los precios</option>
+            <option value="90">Menos de Bs. 90</option>
+            <option value="100">Menos de Bs. 100</option>
+            <option value="150">Menos de Bs. 150</option>
+        </select>
+
+        <!-- TIPO -->
+        <select id="tipo">
+            <option value="">Todos</option>
+            <option value="fisico">Físico</option>
+            <option value="ebook">Ebook</option>
+        </select>
+
+    </div>
+
+    <!-- 🔹 GRID -->
+    <div id="grid-libros" class="grid-libros"></div>
+
+</main>
+
+<script src="libros.js"></script>
+
+</body>
+</html>
